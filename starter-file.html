@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
+    <title>Customizing the Sky and Virtual Environment in A-Frame</title>
+</head>
+<body>
+    <a-scene>
+
+        <!-- Asset Management System -->
+        <a-assets>
+            <img id="sky360" src="assets/360-image.jpg">
+            <img id="skySunny" src="assets/clear-sunny-sky.jpg">
+        </a-assets>
+
+        <a-sky src="#sky360" rotation="0 -90 0"></a-sky>
+
+        <a-plane 
+            color="#FF9999" 
+            rotation="-90 0 0" 
+            width="40" 
+            height="40">
+        </a-plane>
+
+    </a-scene>
+</body>
+</html>
